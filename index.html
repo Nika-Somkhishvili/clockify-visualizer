@@ -4,7 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Clockify Year Summary</title>
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style.css" />
     </head>
     <body>
         <div class="wrap">
@@ -52,7 +52,9 @@
                             />
                         </div>
                         <div>
-                            <label for="earned">Total earned amount in USD $</label>
+                            <label for="earned"
+                                >Total earned amount in USD $</label
+                            >
                             <input
                                 id="earned"
                                 type="number"
@@ -130,13 +132,7 @@
                             <div class="v" id="avgDay">—</div>
                             <div class="s" id="daysCount">—</div>
                         </div>
-                        <div class="stat">
-                            <div class="k">Average hours per active day</div>
-                            <div class="v" id="avgWorkday">—</div>
-                            <div class="s">
-                                Unique days that contain entries
-                            </div>
-                        </div>
+                        
                         <div class="stat">
                             <div class="k">Average hours per month</div>
                             <div class="v" id="avgMonth">—</div>
@@ -164,13 +160,42 @@
                             <div class="v" id="entriesCount">—</div>
                             <div class="s" id="workspaceLabel">—</div>
                         </div>
+
+                        <div class="stat">
+                            <div class="k">Average hours per week</div>
+                            <div class="v" id="avgWeekHours">—</div>
+                            <div class="s">
+                                Total hours ÷ exact weeks in range
+                            </div>
+                        </div>
+
+                        <div class="stat">
+                            <div class="k">Average earned per week</div>
+                            <div class="v" id="earnedWeek">—</div>
+                            <div class="s">
+                                Earned total ÷ exact weeks in range
+                            </div>
+                        </div>
+
+                        <div class="stat">
+                            <div class="k">Office-style workday equivalent</div>
+                            <div class="v" id="officeDayHours">—</div>
+                            <div class="s">
+                                Average monthly hours ÷ 22 workdays
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <div class="k">Average hours per active day</div>
+                            <div class="v" id="avgWorkday">—</div>
+                            <div class="s">
+                                Unique days that contain entries
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <script src="main.js">
-           
-        </script>
+        <script src="main.js"></script>
     </body>
 </html>
