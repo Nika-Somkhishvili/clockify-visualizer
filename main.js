@@ -153,7 +153,7 @@ function renderSummary(summary) {
 
     els.totalHours.innerHTML = formatHours(totalHours);
     els.avgDay.innerHTML = formatHours(avgPerDay);
-    els.avgWorkday.innerHTMLinnerHTML = formatHours(avgPerWorkday);
+    els.avgWorkday.innerHTML  = formatHours(avgPerWorkday);
     els.avgMonth.innerHTML = formatHours(avgPerMonth);
 
     els.earnedDay.innerHTML = formatMoney(earnedPerDay, moneySymbol);
