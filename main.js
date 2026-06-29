@@ -313,7 +313,7 @@ function exactMonthsBetween(start, end) {
     const endD = end.getUTCDate();
 
     const monthDiff = (endY - startY) * 12 + (endM - startM);
-    const dayFraction = (endD - startD) / 31;
+    const dayFraction = (endD - startD) / 30.4375;
     const value = monthDiff + dayFraction;
 
     return Math.max(value, 0.000001);
